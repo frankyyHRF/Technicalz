@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+pyarrow
+matplotlib
+requests
